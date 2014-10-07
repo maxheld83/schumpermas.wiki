@@ -1,4 +1,4 @@
-## Chapter Deadlines Meeting
+## Submission Plan Meeting
 
 *Date: 2014-10-02*
 
@@ -21,7 +21,9 @@
 
 ### Dissertation Structure, Deadlines
 
-**this structure will not be updated; check https://github.com/maxheld83/schumpermas/milestones instead, including progress indicators.
+*this structure will not be updated; to sort by deadline, progress and updates, check https://github.com/maxheld83/schumpermas/milestones instead*
+
+*the subitems of the below list are included as issues.*
 
 1. Introduction [based on introduction]
    - why does any of the following matter?
