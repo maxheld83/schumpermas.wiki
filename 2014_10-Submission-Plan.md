@@ -65,9 +65,9 @@
    - how does this add to the literature on the *subjectivity on taxation*? (fka as "misunderstandings")
    - how does this add to the literature on *empirical effects of deliberation*?
    - how does this add to the *canon of q-studies*?
-   - Draft completed by **2014-02-28**
+   - Draft completed by **2015-02-28**
 1. Conclusion
    - what does this add to the debate on the *crises of the welfare/tax state*?
    - what does this add to the debate on the *crises of pluralist/representative democracy*?
-   - Draft completed by **2014-03-31**
+   - Draft completed by **2015-03-31**
 
