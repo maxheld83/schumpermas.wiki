@@ -7,7 +7,7 @@ On the number of statements, van Exel advcoates using not soo many (not more tha
 > the information is between the statements; if you have a lot of statements, there is not a lot of room between the statements
 > van Exel
 
-Get the latest paper by van Exel; he did a q-study on different conceptions of the good life, including Stiglitz, Nussbaum, OECD, etc. (great!)
+Get the latest paper by van Exel; he did a q-study on different conceptions owe f the good life, including Stiglitz, Nussbaum, OECD, etc. (great!)
 
 Notice that I am a little bit unhappy with the standard for developing statements by van Exel; the "pieces of carpet" analogy is, in a way, much more exacting – and maybe less politicized.
 
@@ -18,6 +18,24 @@ Snowballing might be an interesting idea for the future of CiviCon, too: ask sub
 I don't have a person or viewpoint that woud be more important to rotate to.
 
 van Exel wants a one-stop-shop for Q, maybe a new PQMethod, *including* online administration; this should be a job for
+
+
+# Meeting over Dinner
+
+Present:
+
+- Peter Holtz
+- Christopher Cohrs
+- Melis Ulug
+- Job van Exel
+
+
+Issues:
+
+- [What is Strukturlegetechnik](https://github.com/maxheld83/schumpermas/issues/154)
+- [Look into Latent Class Analysis](https://github.com/maxheld83/schumpermas/issues/155)
+- [Job van Exel recommends "principal axis" as the way to go](https://github.com/aiorazabala/qmethod/issues/20)
+
 
 
 
