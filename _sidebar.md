@@ -1,3 +1,0 @@
-- [[Home]]
-- Feedback and Minutes
-  - [[2014_10 Submission Plan|2014_10-Submission-Plan]]
