@@ -1,0 +1,3 @@
+- funding up to EUR 5000 is not a problem, maybe even a little more
+- Presentations should be less narrative in style, less about my course, just about the project
+- Matthias agrees that the design should not be “dumbed down” to, or reduced to a different set of (more marginally different) taxes.

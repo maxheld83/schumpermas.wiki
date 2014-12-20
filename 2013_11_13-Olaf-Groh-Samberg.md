@@ -1,0 +1,4 @@
+- now, focus on developing the hypotheses further
+- write brochure, questionnaire, hypothesis
+- consider something to “pick up” the participants, not necessarily current tax proposals but something that relates to current poliitcal debates etc, explain why people need more knowledge.
+- further decisions on the research design should be done once the (new) dissertation committee is complete

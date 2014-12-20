@@ -1,0 +1,8 @@
+- Missverständnisse sind Operationalisierung
+- 2 Fragen?
+    - kill the democracy frage
+- Jetzt fokus auf: methodische Umsetzung
+    - make sure it’s not indoctrination
+    - neutrale Darstellung
+- Is generally happy with the diss project
+- recommends getting in touch with Manow, but it’s got to be short.

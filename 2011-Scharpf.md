@@ -1,0 +1,1 @@
+> "Die Frage ist, ob Sie als Policy-Forscher für eine (von wem getragene, wie wahrscheinliche) Revolution oder für reale politische Entscheidungsprozesse in real existierenden Gemeinwesen arbeiten wollen."

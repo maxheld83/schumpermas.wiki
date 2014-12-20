@@ -1,0 +1,2 @@
+- literature recommendation (missed it)
+- try to zoom out from low-complexity (Kirchhof tax) to something bigger, see how it is not so great.
